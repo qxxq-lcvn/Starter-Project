@@ -1,0 +1,44 @@
+name: "💡 I have an idea"
+description: Suggest something new, or a better way to do something
+title: "[Idea] "
+labels: ["💡 idea", "🐾 needs a look"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/form-idea-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/form-idea-light.svg" alt="A new idea. We are all ears, and big ones" width="100%"></picture>
+
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-your-idea-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-your-idea-light.svg" alt="Your idea" width="242"></picture>
+  - type: textarea
+    id: problem
+    attributes:
+      label: "🎯 What would this help you do?"
+      placeholder: I want to plan my week without opening three pages.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "🌸 What is your idea?"
+      description: A rough sketch is fine.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-nice-to-have-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-nice-to-have-light.svg" alt="Nice to have" width="278"></picture>
+  - type: textarea
+    id: today
+    attributes:
+      label: "🍵 How do you manage today?"
+  - type: checkboxes
+    id: help
+    attributes:
+      label: "🦴 Would you like to help?"
+      options:
+        - label: I can help build this
+        - label: I can test it
+  - type: markdown
+    attributes:
+      value: |
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/dividers/nap-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/dividers/nap-light.svg" alt="" width="100%"></picture>

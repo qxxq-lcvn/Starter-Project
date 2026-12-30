@@ -1,0 +1,32 @@
+{
+  "light": {
+    "paper": "#fff6f0",
+    "sky": "#ffe0dc",
+    "moon": "#fff3d9",
+    "hill": "#f7a9b8",
+    "hill2": "#ef8199",
+    "grass": "#4f7a5b",
+    "title": "#d9455f",
+    "text": "#43262a"
+  },
+  "dark": {
+    "paper": "#2a1c30",
+    "cell": "#3b2a42",
+    "moon": "#fff0c4",
+    "title": "#ff9db2",
+    "text": "#ffeef0"
+  },
+  "corgi": {
+    "orange": "#e8803c",
+    "orangeLight": "#f0914b",
+    "cream": "#fff7ea",
+    "creamLight": "#fffaf2",
+    "earPink": "#f6a9b0",
+    "ink": "#43262a"
+  },
+  "sakura": {
+    "petal": "#fbb6c6",
+    "petalWhite": "#ffffff",
+    "centre": "#d9455f"
+  }
+}

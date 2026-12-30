@@ -1,0 +1,72 @@
+[
+  {
+    "name": "🐛 bug",
+    "color": "D9455F",
+    "description": "Something is broken"
+  },
+  {
+    "name": "💡 idea",
+    "color": "F9D77E",
+    "description": "A new feature or a better way"
+  },
+  {
+    "name": "💬 question",
+    "color": "FBB6C6",
+    "description": "Someone needs an answer"
+  },
+  {
+    "name": "📖 docs",
+    "color": "FFF3D9",
+    "description": "Words, guides and examples"
+  },
+  {
+    "name": "🌸 design",
+    "color": "EF8199",
+    "description": "Looks, colour, layout and artwork"
+  },
+  {
+    "name": "🐾 needs a look",
+    "color": "8A5A9E",
+    "description": "New, and nobody has read it yet"
+  },
+  {
+    "name": "good first issue",
+    "color": "F7A9B8",
+    "description": "🌱 A friendly place to start"
+  },
+  {
+    "name": "help wanted",
+    "color": "4F7A5B",
+    "description": "🦴 Extra paws welcome"
+  },
+  {
+    "name": "🏃 in progress",
+    "color": "A9CDB2",
+    "description": "Someone is working on it"
+  },
+  {
+    "name": "⏳ blocked",
+    "color": "6B4136",
+    "description": "Waiting for something else"
+  },
+  {
+    "name": "🌳 big",
+    "color": "6A324B",
+    "description": "Takes more than a few days"
+  },
+  {
+    "name": "🌱 small",
+    "color": "F6D7DC",
+    "description": "Done in one sitting"
+  },
+  {
+    "name": "👯 duplicate",
+    "color": "D9C5BD",
+    "description": "Already covered in another issue"
+  },
+  {
+    "name": "💤 not planned",
+    "color": "BBA9B8",
+    "description": "Closed, with thanks"
+  }
+]

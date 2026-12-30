@@ -1,0 +1,59 @@
+name: "🐛 Something is broken"
+description: Tell us what went wrong so we can sniff it out
+title: "[Bug] "
+labels: ["🐛 bug", "🐾 needs a look"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/form-bug-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/form-bug-light.svg" alt="Let's sniff it out. Tell us what went wrong" width="100%"></picture>
+
+        Thanks for telling us. The steps are the most helpful part, so take a moment with those.
+
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-the-problem-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-the-problem-light.svg" alt="The problem" width="279"></picture>
+  - type: textarea
+    id: happened
+    attributes:
+      label: "🐾 What happened?"
+      description: Say what you saw, and what you expected instead.
+      placeholder: I pressed Save, and the page went blank. I expected to see my list.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "👣 How can we see it too?"
+      placeholder: |
+        1. Go to ...
+        2. Press ...
+        3. See ...
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: "🚧 How much does it get in your way?"
+      options:
+        - "🛑 It stops me completely"
+        - "🌿 I found a way around it"
+        - "🌱 It is small, but worth fixing"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-nice-to-have-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/github/head-nice-to-have-light.svg" alt="Nice to have" width="278"></picture>
+  - type: input
+    id: setup
+    attributes:
+      label: "🏡 Your setup"
+      placeholder: Version 0.1.0, Chrome, Windows 11
+  - type: textarea
+    id: extra
+    attributes:
+      label: "📷 Screenshots or error messages"
+      description: Remove passwords, keys and personal details first.
+  - type: markdown
+    attributes:
+      value: |
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/dividers/nap-dark.svg"><img src="https://github.com/YOUR-USERNAME/YOUR-REPO/raw/main/assets/readme/dividers/nap-light.svg" alt="" width="100%"></picture>
